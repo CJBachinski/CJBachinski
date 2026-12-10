@@ -2,8 +2,6 @@
 
 Accounting graduate (DeSales University, December 2026). I build and test AI agents for finance work: reconciliations, credit analysis, reading filings.
 
-I am looking for a deployment strategist or forward deployed accountant role, where the job is putting AI agents into a finance team's real work and showing where they can and cannot be trusted.
-
 ## Projects
 
 - **[bank-rec-agent](https://github.com/CJBachinski/bank-rec-agent)**: an agent that reconciles bank activity to the cash ledger, with a separate verifier that checks every match before anything is cleared. 20 trap cases, 0 errors in 60 trials. Synthetic data.
